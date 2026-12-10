@@ -1,14 +1,14 @@
-# Pre-Mecatrónica
+# ROADMAP PRÁCTICO Pre-Mecatrónica
 
-Laboratorio centralizado autodidacta y monorepo de desarrollo práctico autodidacta Pre-Mecatrónica.
+``0% teórico · 100% práctico``
 
-* -- Teoría creada por Claude AI. --
+* -- ROADMAP creado por Claude basado en el Pensum de Ingeniería Mecatrónica UNIMINUTO Virtual --
 * -- Educación guiada por Claude AI. --
 * -- Prácticas independientes sin intervención de AI. --
 
 ## Descripción del Repositorio
 
-Por medio de este repositorio se conocerá y practicará de forma autodidacta las bases necesarias para la Ingeniería Mecatrónica en la actualidad.
+Por medio de este repositorio se conocerá y practicará de forma autodidacta las bases prácticas necesarias para la Ingeniería Mecatrónica en la actualidad.
 
 Este repositorio usa la licencia [MIT](/LICENSE), por lo que cualquier persona puede hacer uso de este para aprender, replicar o usar sin ningún compromiso y totalmente gratis, siempre que respete y tenga en cuenta lo que se aclara en la Licencia.
 
@@ -20,31 +20,23 @@ Este repositorio usa la licencia [MIT](/LICENSE), por lo que cualquier persona p
 
 ## Roadmap
 
-Este repositorio estará basado en un roadmap por **20** niveles y un **proyecto final**, los cuales son:
+Este repositorio estará basado en un roadmap por **13** fases:
 
-| **Nivel** | **Título** | **Carpeta** | **Estado** |
+| **Fase** | **Título** | **Carpeta** | **Estado** |
 | :---: | :---: | :---: | :---: |
-| **0** | Entorno de trabajo, Git y método de estudio | [Nivel 0](/Nivel%200/) | ✅ |
-| **1** | Aritmética y álgebra esencial | | |
-| **2** | Funciones y trigonometría | | |
-| **3** | Geometría | | |
-| **4** | Álgebra lineal | | |
-| **5** | Cálculo diferencial | | |
-| **6** | Cálculo integral | | |
-| **7** | Física mecánica | | |
-| **8** | Lógica de programación con Python | | |
-| **9** | Programación orientada a objetos | | |
-| **10** | Circuitos eléctricos | | |
-| **11** | Electrónica analógica | | |
-| **12** | Electrónica digital | | |
-| **13** | Microcontroladores y sistemas embebidos | | |
-| **14** | Probabilidad y estadística | | |
-| **15** | Ecuaciones diferenciales y sistemas dinámicos | | |
-| **16** | Diseño asistido por computador (CAD) | | |
-| **17** | Control y automatización | | |
-| **18** | Robótica | | |
-| **19** | IoT, visión por computador y Machine Learning | | |
-| **Proyecto Final** | Brazo robótico inteligente | | |
+| **0** | Taller y hábitos | | |
+| **1** | Circuitos y electricidad | | |
+| **2** | Electrónica análoga | | |
+| **3** | Lógica y electrónica digital | | |
+| **4** | Microcontroladores y embebidos | | |
+| **5** | CAD y diseño mecánico | | |
+| **6** | Actuadores, potencia y máquinas | | |
+| **7** | Sistemas dinámicos y control | | |
+| **8** | Automatización industrial y PLC | | |
+| **9** | Robótica | | |
+| **10** | IoT y Edge Computing | | |
+| **11** | Visión por computador y Machine Learning | | |
+| **12** | Proyecto integrador (capstone) | | |
 
 ## Referencias
 
@@ -56,6 +48,10 @@ Los íconos fueron tomados de:
 
 <!-- * El documento .gitignore fue creado con la ayuda de [gitignore.io](https://www.toptal.com/developers/gitignore) -->
 
-## Licencia
+## Última Fecha Actualización Repositorio
 
-Para mayor información leer [LICENSE](/LICENSE)
+```txt
+===========
+09/12/2026
+===========
+```
