@@ -24,7 +24,7 @@ Este repositorio estará basado en un roadmap por **13** fases:
 
 | **Fase** | **Título** | **Carpeta** | **Estado** |
 | :---: | :---: | :---: | :---: |
-| **0** | Taller y hábitos | | |
+| **0** | Taller y hábitos | [Fase 0](/fase-00-taller/) | ⏳ En curso |
 | **1** | Circuitos y electricidad | | |
 | **2** | Electrónica análoga | | |
 | **3** | Lógica y electrónica digital | | |
